@@ -85,7 +85,7 @@ If you use this repository, please cite the main article and the study from whic
 ### Main article
 
 ```bibtex
-@article{tomazela2025bamlss,
+@article{tomazela2027bamlss,
   author  = {Tomazela, Bianca and Amorim, Juliana Campos and Silva, Luciana Duque and Guerra, Saulo Philipe Sebastião and Eufrade-Junior, Humberto Jesus and Prataviera, Fábio},
   title   = {Bayesian additive modeling of carbon stock in eucalypt plantations},
   journal = {Journal of Sustainable Forestry},
