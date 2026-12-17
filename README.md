@@ -89,7 +89,8 @@ If you use this repository, please cite the main article and the study from whic
   author  = {Tomazela, Bianca and Amorim, Juliana Campos and Silva, Luciana Duque and Guerra, Saulo Philipe Sebastião and Eufrade-Junior, Humberto Jesus and Prataviera, Fábio},
   title   = {Bayesian additive modeling of carbon stock in eucalypt plantations},
   journal = {Journal of Sustainable Forestry},
-  year    = {20xx}
+  year    = {2027},
+  doi     = {10.1080/10549811.2026.2775420}
 }
 ```
 
